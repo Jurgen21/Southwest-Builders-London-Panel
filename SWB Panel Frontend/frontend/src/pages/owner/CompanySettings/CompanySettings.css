@@ -1,0 +1,120 @@
+.settingsPage h2 {
+    color: #fff;
+    padding: 20px 20px 0 20px;
+}
+
+.businessInfo {
+    margin: 20px;
+    border: 1px solid #7c7c7c;
+    background-color: #252525;
+    color: #fff;
+    padding: 20px;
+    border-radius: 7px;
+}
+.intro {
+    font-size: 1.2rem;
+}
+
+.introDiv {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 60px;
+    row-gap: 15px;
+}
+
+.inputInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.inputInfo label {
+    color: #9c9c9c;
+    padding-bottom: 5px;
+}
+.inputInfo input {
+    border: 1px solid #7c7c7c;
+    border-radius: 5px;
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 7px 15px;
+}
+
+.inputInfoAddress {
+    display: flex;
+    flex-direction: column;
+    grid-column: span 2;
+}
+.inputInfoAddress label {
+    color: #9c9c9c;
+    padding-bottom: 5px;
+}
+.inputInfoAddress input {
+    border: 1px solid #7c7c7c;
+    border-radius: 5px;
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 7px 15px;
+}
+
+.brandingDiv {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.brandLogo img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.logoInput {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.logoInput button:hover {
+    transition: all 0.4s ease;
+    background-color: #1a1a1a !important;
+}
+
+
+.logoInput p {
+    margin: 0;
+}
+
+.settingsButton {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0 20px;
+}
+.settingsButton .cancel {
+    padding: 5px 10px;
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 1px solid #7c7c7c;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+
+.settingsButton .saveChanges {
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+    background-color: #fff;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.4s ease;
+    color: #1a1a1a;
+}
+.settingsButton .saveChanges i {
+    font-size: 1.4rem;
+    padding-left: 10px;
+}
+.settingsButton .saveChanges:hover {
+    background-color: #252525;
+    color: #fff;
+    border: 1px solid #7c7c7c;
+}

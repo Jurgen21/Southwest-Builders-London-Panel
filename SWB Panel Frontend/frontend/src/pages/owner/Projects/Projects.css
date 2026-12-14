@@ -1,0 +1,66 @@
+.projectsDiv {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.projectInfo {
+    background-color: #252525;
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.projectName {
+    display: flex;
+    justify-content: space-between;
+}
+.projectName p {
+    margin: 0;
+}
+.projectStatus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.projectStatus .active {
+    background-color: #04342C;
+    color: #5DCAA5;
+    border-radius: 20px;
+    padding: 3px 10px;
+}
+.projectStatus .pending {
+    background-color: #412402;
+    color: #FAC775;
+    border-radius: 20px;
+    padding: 3px 10px;
+}
+.projectStatus .completed {
+    background-color: #042C53;
+    color: #85B7EB;
+    border-radius: 20px;
+    padding: 3px 10px;
+}
+.projectDeadline i {
+    padding-right: 10px;
+}
+
+.projectFooter {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 1rem;
+}
+.projectFooter p {
+    margin: 0;
+}
+.projectDeadline {
+    display: flex;
+    align-items: center;
+}
+.projectEdit {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}

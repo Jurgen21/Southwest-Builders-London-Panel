@@ -1,0 +1,26 @@
+.statusWrapper {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.present,
+.late,
+.absent {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 3px 10px;
+}
+
+.late {
+    background-color: #412402;
+    color: #FAC775;
+}
+.present {
+    background-color: #04342C;
+    color: #5DCAA5;
+}
+.absent {
+    background-color: #501313;
+    color: #F09595;
+}

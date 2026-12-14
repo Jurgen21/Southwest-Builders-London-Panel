@@ -1,0 +1,331 @@
+.pageHeader {
+    display: flex;
+    justify-content: space-between;
+}
+.pageHeader h4 {
+    display: flex;
+    margin: 0;
+    align-items: center;
+}
+.btn2 {
+    position: relative;
+    display: inline-block;
+    padding: 10px 30px;
+    border: 2px solid #fefefe;
+    text-transform: uppercase;
+    color: #fefefe;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+    background-color: transparent;
+    cursor: pointer;
+}
+.btn2::before {
+    content: "";
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    width: calc(100% + 6px);
+    height: calc(100% + 2px);
+    background-color: #1a1a1a;
+    transition: 0.3s ease-out;
+    transform: scaleY(1);
+}
+.btn2::after {
+    content: "";
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    width: calc(100% + 4px);
+    height: calc(100% - 50px);
+    background-color: #1a1a1a;
+    transition: 0.3s ease-out;
+    transform: scaleY(1);
+}
+.btn2:hover::before {
+    transform: translateY(-25px);
+    height: 0;
+}
+.btn2:hover::after {
+    transform: scaleX(0);
+    transition-delay: 0.15s;
+}
+.btn2:hover {
+    border: 2px solid #fefefe;
+}
+.btn2 .spn2 {
+    position: relative;
+    z-index: 3;
+    text-decoration: none;
+    border: none;
+    background-color: transparent;
+}
+
+.emp-table-card {
+    background: #252525;
+    border: 1px solid #7c7c7c;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 1.5rem;
+}
+
+.emp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.emp-table thead tr {
+    border-bottom: 1px solid #7c7c7c;
+}
+
+.emp-table th {
+    text-align: left;
+    padding: 10px 1rem;
+    font-size: 12px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.emp-table th:first-child { padding-left: 1.25rem; }
+.emp-table th:last-child { padding-right: 1.25rem; }
+
+.emp-table tbody tr {
+    border-bottom: 1px solid #7c7c7c;
+    transition: background 0.15s;
+}
+
+.emp-table tbody tr:last-child { border-bottom: none; }
+
+.emp-table td {
+    padding: 12px 1rem;
+    color: #fff;
+    vertical-align: middle;
+}
+
+.emp-table td:first-child { padding-left: 1.25rem; }
+.emp-table td:last-child { padding-right: 1.25rem; }
+
+.emp-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.emp-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+.emp-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.emp-id {
+    margin: 0;
+    font-size: 12px;
+    color: #555;
+}
+
+.emp-badge {
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.badge-green { background: #0a2e20; color: #1D9E75; }
+.badge-amber { background: #2e2010; color: #FAC775; }
+.badge-red   { background: #2e0e0e; color: #E24B4A; }
+.badge-blue   { background: rgb(0 34 71); color: rgb(55, 138, 221); }
+
+.emp-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+}
+
+.emp-btn {
+    background: none;
+    border: 1px solid #7c7c7c;
+    border-radius: 6px;
+    padding: 5px 8px;
+    cursor: pointer;
+    color: #888780;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.emp-btn:hover { background: #252525; }
+.emp-btn.danger { color: #E24B4A; }
+
+.emp-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 1.25rem;
+    border-top: 1px solid #7c7c7c;
+}
+
+.emp-footer-info {
+    font-size: 13px;
+    color: #fff;
+}
+
+.emp-pagination {
+    display: flex;
+    gap: 6px;
+}
+
+.emp-page-btn {
+    background: none;
+    border: 1px solid #7c7c7c;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 13px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.emp-page-btn.active {
+    background: #252525;
+    border-color: #fff;
+}
+
+.emp-form-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.emp-form-card {
+    background: #252525;
+    border: 1px solid #252525;
+    border-radius: 12px;
+    width: 520px;
+    overflow: hidden;
+}
+
+.emp-form-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid #888780;
+}
+
+.emp-form-title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    margin: 0;
+}
+
+.emp-form-close {
+    background: none;
+    border: none;
+    color: #888780;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.emp-form-close:hover { color: #fff; }
+
+.emp-form-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.emp-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.emp-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.emp-form-group label {
+    font-size: 13px;
+    color: #888780;
+}
+
+.emp-form-group input,
+.emp-form-group select {
+    background: #252525;
+    border: 1px solid #888780;
+    border-radius: 8px;
+    padding: 0 12px;
+    height: 38px;
+    font-size: 14px;
+    color: #c0bfbe;
+    outline: none;
+    width: 100%;
+}
+
+.emp-form-group input::placeholder { color: #444; }
+
+.emp-form-group input:focus,
+.emp-form-group select:focus {
+    border-color: #7F77DD;
+}
+
+.emp-form-group select option { background: #252525; }
+
+.emp-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 1.25rem 1.5rem;
+    border-top: 1px solid #888780;
+}
+
+.emp-cancel-btn {
+    background: none;
+    border: 1px solid #888780;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #888780;
+    cursor: pointer;
+}
+
+.emp-cancel-btn:hover { background: #252525; }
+
+.emp-submit-btn {
+    background: #1a1a1a;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.emp-submit-btn:hover {
+    transition: all 0.4s ease;
+    background: #111;
+}

@@ -1,0 +1,57 @@
+.priorityLevel {
+    vertical-align: middle;
+}
+
+.priorityWrapper {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.high,
+.medium,
+.low {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 3px 10px;
+}
+
+.high {
+    background-color: #4A1B0C;
+    color: #F0997B;
+}
+.medium {
+    background-color: #412402;
+    color: #FAC775;
+}
+.low {
+    background-color: #04342C;
+    color: #5DCAA5;
+}
+
+.statusWrapper {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.inProgress,
+.toDo,
+.completed {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 3px 10px;
+}
+
+.inProgress {
+    background-color: #412402;
+    color: #FAC775;
+}
+.completed {
+    background-color: #04342C;
+    color: #5DCAA5;
+}
+.toDo {
+    background-color: #042C53;
+    color: #85B7EB;
+}

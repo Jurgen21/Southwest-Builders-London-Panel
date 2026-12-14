@@ -1,0 +1,26 @@
+.statusWrapper {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.status-PAID,
+.status-PENDING,
+.status-OVERDUE {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 3px 10px;
+}
+
+.status-PENDING {
+    background-color: #412402;
+    color: #FAC775;
+}
+.status-PAID {
+    background-color: #04342C;
+    color: #5DCAA5;
+}
+.status-OVERDUE {
+    background-color: #501313;
+    color: #F09595;
+}
